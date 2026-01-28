@@ -1,0 +1,25 @@
+[project]
+name = "codeformgenerator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiogram>=3.20.0.post0",
+    "ipykernel>=7.1.0",
+    "loguru>=0.7.3",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.0",
+    "python-dotenv>=1.1.1",
+    "qrcode>=8.2",
+    "reportlab>=4.4.2",
+    "xlrd>=2.0.2",
+]
+
+[dependency-groups]
+dev = [
+    "coverage>=7.9.1",
+    "pytest>=8.4.1",
+    "pytest-asyncio>=1.0.0",
+    "pytest-cov>=6.2.1",
+]
